@@ -173,6 +173,191 @@ const Index = () => {
         </div>
       </section>
 
+      {/* AI Technology Experiments */}
+      <section
+        id="ai-tech"
+        className="py-20 px-4 bg-gradient-to-br from-atflow-navy/5 to-primary/5 relative overflow-hidden"
+      >
+        <div className="container mx-auto">
+          <div className="text-center mb-16">
+            <Badge variant="secondary" className="mb-4">
+              <Bot className="w-4 h-4 mr-2" />
+              AI Technology Lab
+            </Badge>
+            <h2 className="text-4xl font-bold mb-4 text-foreground">
+              AI와 사람을 연결하는 실험들
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+              최신 AI 기술을 활용해 감정 인식, 개인화된 케어, 그리고 인간적인
+              위로를 제공하는 혁신적인 도구들을 개발하고 있습니다.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+            {/* Emotion Labeling System */}
+            <Card className="group hover:scale-105 transition-all duration-500 border-2 hover:border-primary/50 bg-background/80 backdrop-blur">
+              <CardHeader>
+                <div className="w-16 h-16 bg-gradient-to-br from-primary/20 to-accent/20 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Brain className="w-8 h-8 text-primary" />
+                </div>
+                <CardTitle className="text-2xl flex items-center">
+                  감정 라벨링 시스템
+                  <Badge variant="outline" className="ml-3 text-xs">
+                    BETA
+                  </Badge>
+                </CardTitle>
+                <CardDescription className="text-lg">
+                  사건이나 경험을 입력하면 AI가 감정을 분석하고 라벨링해주는
+                  시스템
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <div className="bg-muted/50 rounded-lg p-4 border-l-4 border-primary">
+                    <p className="text-sm text-muted-foreground mb-2">
+                      입력 예시:
+                    </p>
+                    <p className="text-foreground">
+                      "오늘 중요한 발표가 있었는데 실수를 했어요..."
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <Badge variant="secondary" className="text-xs">
+                      😟 불안
+                    </Badge>
+                    <Badge variant="secondary" className="text-xs">
+                      😔 실망
+                    </Badge>
+                    <Badge variant="secondary" className="text-xs">
+                      💪 성장욕구
+                    </Badge>
+                  </div>
+                  <div className="flex items-center space-x-2 text-sm text-muted-foreground">
+                    <TrendingUp className="w-4 h-4" />
+                    <span>92% 정확도로 감정 인식</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Comfort Guide Tool */}
+            <Card className="group hover:scale-105 transition-all duration-500 border-2 hover:border-accent/50 bg-background/80 backdrop-blur">
+              <CardHeader>
+                <div className="w-16 h-16 bg-gradient-to-br from-accent/20 to-atflow-mint/20 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <MessageCircle className="w-8 h-8 text-accent" />
+                </div>
+                <CardTitle className="text-2xl flex items-center">
+                  위로 가이드 툴
+                  <Badge variant="outline" className="ml-3 text-xs">
+                    LIVE
+                  </Badge>
+                </CardTitle>
+                <CardDescription className="text-lg">
+                  주변 사람들에게 올바른 위로와 지지를 제공하는 방법을 AI가 안내
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <div className="bg-muted/50 rounded-lg p-4 border-l-4 border-accent">
+                    <p className="text-sm text-muted-foreground mb-2">
+                      상황 분석:
+                    </p>
+                    <p className="text-foreground">
+                      "친구가 우울해하고 있어요"
+                    </p>
+                  </div>
+                  <div className="space-y-2">
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                      <p className="text-sm text-foreground">
+                        "네 기분이 이해돼"라고 말해보세요
+                      </p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                      <p className="text-sm text-foreground">
+                        조언보다는 경청에 집중하세요
+                      </p>
+                    </div>
+                    <div className="flex items-start space-x-3">
+                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                      <p className="text-sm text-foreground">
+                        함께 있어주겠다는 의지를 표현하세요
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Interactive Demo Section */}
+          <div className="relative">
+            <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-atflow-teal/10 rounded-3xl p-8 border border-primary/20">
+              <div className="text-center mb-8">
+                <h3 className="text-2xl font-bold mb-4 text-foreground">
+                  실시간 감정 분석 체험
+                </h3>
+                <p className="text-muted-foreground">
+                  아래에 오늘의 기분이나 경험을 입력해보세요
+                </p>
+              </div>
+
+              <div className="max-w-2xl mx-auto">
+                <div className="relative">
+                  <textarea
+                    className="w-full h-32 p-4 rounded-lg border border-border bg-background/50 backdrop-blur resize-none focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all duration-300"
+                    placeholder="예: 오늘 새로운 프로젝트를 시작했는데 설레면서도 걱정이 돼요..."
+                  />
+                  <Button className="absolute bottom-4 right-4">
+                    <Search className="w-4 h-4 mr-2" />
+                    분석하기
+                  </Button>
+                </div>
+
+                <div className="mt-6 p-4 bg-background/70 rounded-lg border border-border/50">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-sm font-medium text-muted-foreground">
+                      감정 분석 결과
+                    </span>
+                    <div className="flex space-x-1">
+                      <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                      <div className="w-2 h-2 bg-accent rounded-full animate-pulse delay-100"></div>
+                      <div className="w-2 h-2 bg-atflow-teal rounded-full animate-pulse delay-200"></div>
+                    </div>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <Badge variant="secondary" className="animate-pulse">
+                      😊 기대감 85%
+                    </Badge>
+                    <Badge
+                      variant="secondary"
+                      className="animate-pulse delay-100"
+                    >
+                      😰 불안 62%
+                    </Badge>
+                    <Badge
+                      variant="secondary"
+                      className="animate-pulse delay-200"
+                    >
+                      💪 동기부여 78%
+                    </Badge>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Floating Tech Elements */}
+          <div className="absolute top-10 left-10 opacity-20">
+            <div className="w-32 h-32 bg-gradient-to-br from-primary to-transparent rounded-full animate-pulse"></div>
+          </div>
+          <div className="absolute bottom-10 right-10 opacity-20">
+            <div className="w-24 h-24 bg-gradient-to-br from-accent to-transparent rounded-full animate-pulse delay-1000"></div>
+          </div>
+        </div>
+      </section>
+
       {/* Services */}
       <section id="services" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">

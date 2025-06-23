@@ -206,10 +206,36 @@ const Index = () => {
               </div>
             </div>
             <div className="relative">
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-8 h-96 flex items-center justify-center">
-                <div className="w-64 h-64 bg-gradient-to-br from-primary to-accent rounded-full opacity-20 animate-pulse"></div>
+              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-3xl p-8 h-96 flex items-center justify-center relative overflow-hidden">
+                <div
+                  className="w-64 h-64 bg-gradient-to-br from-primary to-accent rounded-full opacity-20 animate-pulse"
+                  style={{ transform: `scale(${1 + scrollY * 0.0001})` }}
+                ></div>
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <Activity className="w-24 h-24 text-primary" />
+                  <Activity
+                    className="w-24 h-24 text-primary animate-pulse"
+                    style={{ transform: `rotate(${scrollY * 0.1}deg)` }}
+                  />
+                </div>
+
+                {/* Floating Data Points */}
+                <div className="absolute top-4 left-4 opacity-40">
+                  <div className="flex items-center space-x-1 text-xs text-primary">
+                    <Database className="w-3 h-3" />
+                    <span>AI Processing</span>
+                  </div>
+                </div>
+                <div className="absolute bottom-4 right-4 opacity-40">
+                  <div className="flex items-center space-x-1 text-xs text-accent">
+                    <Brain className="w-3 h-3" />
+                    <span>Neural Networks</span>
+                  </div>
+                </div>
+                <div className="absolute top-1/2 left-4 opacity-40">
+                  <div className="flex items-center space-x-1 text-xs text-atflow-teal">
+                    <Code className="w-3 h-3" />
+                    <span>ML Models</span>
+                  </div>
                 </div>
               </div>
             </div>

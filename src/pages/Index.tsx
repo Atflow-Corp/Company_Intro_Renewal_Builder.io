@@ -89,10 +89,10 @@ const Index = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="py-20 px-4 bg-gradient-to-br from-background via-secondary/30 to-accent/10">
-        <div className="container mx-auto text-center">
+      <section className="py-20 px-4 bg-gradient-to-br from-background via-secondary/30 to-accent/10 relative overflow-hidden">
+        <div className="container mx-auto text-center relative z-10">
           <div className="max-w-4xl mx-auto">
-            <Badge variant="secondary" className="mb-6 text-sm">
+            <Badge variant="secondary" className="mb-6 text-sm animate-pulse">
               <Sparkles className="w-4 h-4 mr-2" />
               Digital Healthcare Innovation from Seoul
             </Badge>
@@ -105,7 +105,10 @@ const Index = () => {
               emotional strain.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Button size="lg" className="text-lg px-8 py-6">
+              <Button
+                size="lg"
+                className="text-lg px-8 py-6 hover:scale-105 transition-transform duration-300"
+              >
                 Discover Purple Whale
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
@@ -113,13 +116,46 @@ const Index = () => {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="text-lg px-8 py-6"
+                  className="text-lg px-8 py-6 hover:scale-105 transition-transform duration-300"
                 >
                   Learn About Our Mission
                 </Button>
               </Link>
             </div>
           </div>
+        </div>
+
+        {/* Animated Background Elements */}
+        <div
+          className="absolute top-20 left-20 opacity-30"
+          style={{ transform: `translateY(${scrollY * 0.2}px)` }}
+        >
+          <div className="w-40 h-40 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full animate-pulse"></div>
+        </div>
+        <div
+          className="absolute top-40 right-20 opacity-20"
+          style={{ transform: `translateY(${scrollY * -0.1}px)` }}
+        >
+          <Cpu
+            className="w-24 h-24 text-primary animate-spin"
+            style={{ animationDuration: "20s" }}
+          />
+        </div>
+        <div
+          className="absolute bottom-20 left-1/2 opacity-25"
+          style={{
+            transform: `translateX(-50%) translateY(${scrollY * 0.15}px)`,
+          }}
+        >
+          <Bot className="w-16 h-16 text-accent animate-bounce" />
+        </div>
+        <div
+          className="absolute top-1/2 right-10 opacity-30"
+          style={{
+            transform: `translateY(-50%) translateX(${scrollY * 0.1}px)`,
+          }}
+        >
+          <div className="w-32 h-32 border-2 border-primary/30 rounded-full animate-pulse"></div>
         </div>
       </section>
 

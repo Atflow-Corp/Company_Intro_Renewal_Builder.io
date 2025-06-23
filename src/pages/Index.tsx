@@ -323,7 +323,7 @@ const Index = () => {
                   </Badge>
                 </CardTitle>
                 <CardDescription className="text-lg">
-                  주변 사람들에게 올바른 위로와 지지를 제공하는 방법을 AI가 안내
+                  주변 사��들에게 올바른 위로와 지지를 제공하는 방법을 AI가 안내
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -508,6 +508,186 @@ const Index = () => {
                 </ul>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Tech Innovation Showcase */}
+      <section className="py-20 px-4 bg-gradient-to-br from-atflow-navy/10 to-primary/5 relative">
+        <div className="container mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4 text-foreground">
+              기술 혁신의 현장
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+              실시간으로 동작하는 AI 시스템들이 어떻게 사용자의 감정과
+              상호작용하는지 확인해보세요
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            {/* Real-time Emotion Detection */}
+            <Card className="group hover:scale-105 transition-all duration-500 bg-background/80 backdrop-blur border border-primary/20">
+              <CardHeader className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full mx-auto mb-4 flex items-center justify-center group-hover:animate-spin">
+                  <Brain className="w-8 h-8 text-primary" />
+                </div>
+                <CardTitle className="text-lg">실시간 감정 인식</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <div className="space-y-3">
+                  <div className="flex justify-between items-center">
+                    <span className="text-sm text-muted-foreground">기쁨</span>
+                    <div className="w-20 h-2 bg-muted rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-gradient-to-r from-primary to-accent animate-pulse"
+                        style={{ width: "75%" }}
+                      ></div>
+                    </div>
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span className="text-sm text-muted-foreground">불안</span>
+                    <div className="w-20 h-2 bg-muted rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-gradient-to-r from-accent to-atflow-teal animate-pulse delay-100"
+                        style={{ width: "45%" }}
+                      ></div>
+                    </div>
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span className="text-sm text-muted-foreground">집중</span>
+                    <div className="w-20 h-2 bg-muted rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-gradient-to-r from-atflow-teal to-primary animate-pulse delay-200"
+                        style={{ width: "88%" }}
+                      ></div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* AI Conversation */}
+            <Card className="group hover:scale-105 transition-all duration-500 bg-background/80 backdrop-blur border border-accent/20">
+              <CardHeader className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-br from-accent/20 to-atflow-mint/20 rounded-full mx-auto mb-4 flex items-center justify-center">
+                  <MessageCircle className="w-8 h-8 text-accent group-hover:animate-bounce" />
+                </div>
+                <CardTitle className="text-lg">AI 대화 시스템</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-2 text-xs">
+                  <div className="bg-primary/10 rounded-lg p-2 text-right">
+                    <span>"오늘 힘든 하루였어요"</span>
+                  </div>
+                  <div className="bg-accent/10 rounded-lg p-2">
+                    <span>
+                      그런 날이 있으시는군요. 어떤 부분이 가장 힘드셨나요?
+                    </span>
+                  </div>
+                  <div className="flex items-center space-x-1 text-muted-foreground">
+                    <div className="w-1 h-1 bg-accent rounded-full animate-pulse"></div>
+                    <div className="w-1 h-1 bg-accent rounded-full animate-pulse delay-100"></div>
+                    <div className="w-1 h-1 bg-accent rounded-full animate-pulse delay-200"></div>
+                    <span className="text-xs ml-2">AI가 응답 중...</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Data Processing */}
+            <Card className="group hover:scale-105 transition-all duration-500 bg-background/80 backdrop-blur border border-atflow-teal/20">
+              <CardHeader className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-br from-atflow-teal/20 to-atflow-mint/20 rounded-full mx-auto mb-4 flex items-center justify-center">
+                  <Database className="w-8 h-8 text-atflow-teal group-hover:animate-pulse" />
+                </div>
+                <CardTitle className="text-lg">데이터 분석</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center">
+                <div className="space-y-2">
+                  <div className="flex justify-between text-xs">
+                    <span className="text-muted-foreground">처리된 대화</span>
+                    <span className="text-foreground font-mono">1,247,392</span>
+                  </div>
+                  <div className="flex justify-between text-xs">
+                    <span className="text-muted-foreground">감정 패턴</span>
+                    <span className="text-foreground font-mono">98.7%</span>
+                  </div>
+                  <div className="flex justify-between text-xs">
+                    <span className="text-muted-foreground">응답 속도</span>
+                    <span className="text-foreground font-mono">0.3초</span>
+                  </div>
+                  <div className="w-full h-1 bg-muted rounded-full overflow-hidden mt-3">
+                    <div className="h-full bg-gradient-to-r from-atflow-teal to-primary animate-pulse"></div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Interactive Flow Visualization */}
+          <div className="relative bg-gradient-to-r from-primary/5 via-accent/5 to-atflow-teal/5 rounded-3xl p-8 border border-primary/10">
+            <div className="text-center mb-8">
+              <h3 className="text-2xl font-bold mb-4 text-foreground">
+                실시간 Flow State 시각화
+              </h3>
+              <p className="text-muted-foreground">
+                사용자의 상호작용이 실시간으로 Flow 지수에 어떤 영향을 미치는지
+                확인하세요
+              </p>
+            </div>
+
+            <div className="flex justify-center items-center space-x-8">
+              <div className="text-center">
+                <div
+                  className="w-24 h-24 rounded-full border-4 border-primary/30 flex items-center justify-center relative"
+                  style={{
+                    transform: `scale(${1 + Math.sin(Date.now() * 0.001) * 0.1})`,
+                  }}
+                >
+                  <span className="text-2xl font-bold text-primary">87%</span>
+                  <div className="absolute inset-0 rounded-full border-4 border-primary animate-ping opacity-20"></div>
+                </div>
+                <p className="text-sm text-muted-foreground mt-2">Flow Index</p>
+              </div>
+
+              <div className="flex flex-col space-y-2">
+                <div className="w-32 h-2 bg-muted rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-gradient-to-r from-primary to-accent transition-all duration-1000"
+                    style={{
+                      width: `${75 + Math.sin(Date.now() * 0.002) * 15}%`,
+                    }}
+                  ></div>
+                </div>
+                <div className="w-32 h-2 bg-muted rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-gradient-to-r from-accent to-atflow-teal transition-all duration-1000"
+                    style={{
+                      width: `${60 + Math.cos(Date.now() * 0.0015) * 20}%`,
+                    }}
+                  ></div>
+                </div>
+                <div className="w-32 h-2 bg-muted rounded-full overflow-hidden">
+                  <div
+                    className="h-full bg-gradient-to-r from-atflow-teal to-primary transition-all duration-1000"
+                    style={{
+                      width: `${80 + Math.sin(Date.now() * 0.0025) * 10}%`,
+                    }}
+                  ></div>
+                </div>
+              </div>
+
+              <div className="text-center">
+                <Activity
+                  className="w-16 h-16 text-accent mx-auto animate-pulse"
+                  style={{ transform: `rotate(${Date.now() * 0.01}deg)` }}
+                />
+                <p className="text-sm text-muted-foreground mt-2">
+                  Neural Activity
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

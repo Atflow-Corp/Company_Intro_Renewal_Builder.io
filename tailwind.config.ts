@@ -52,6 +52,15 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // AtFlow brand colors
+        atflow: {
+          blue: "hsl(220, 85%, 60%)",
+          purple: "hsl(270, 60%, 70%)",
+          teal: "hsl(180, 70%, 50%)",
+          mint: "hsl(160, 60%, 70%)",
+          navy: "hsl(225, 20%, 25%)",
+          gray: "hsl(225, 10%, 50%)",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",

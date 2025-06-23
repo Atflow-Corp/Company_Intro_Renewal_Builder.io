@@ -323,7 +323,7 @@ const Index = () => {
                   </Badge>
                 </CardTitle>
                 <CardDescription className="text-lg">
-                  주변 사��들에게 올바른 위로와 지지를 제공하는 방법을 AI가 안내
+                  주변 사람들에게 올바른 위로와 지지를 제공하는 방법을 AI가 안내
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -786,63 +786,119 @@ const Index = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <Card className="text-center hover:shadow-lg transition-all duration-300">
+            <Card
+              className="text-center hover:shadow-lg hover:scale-105 transition-all duration-500 group border-2 hover:border-primary/50"
+              style={{
+                transform: `translateY(${Math.sin(scrollY * 0.01) * 5}px)`,
+                transition: "transform 0.1s ease-out",
+              }}
+            >
               <CardHeader>
-                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
                   <Target className="w-8 h-8 text-primary" />
                 </div>
                 <CardTitle className="text-xl">UX Design</CardTitle>
+                <Badge variant="outline" className="text-xs">
+                  AI-Enhanced
+                </Badge>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
                   Human-centered design expertise focused on healthcare
                   accessibility and emotional intelligence.
                 </p>
+                <div className="mt-4 flex justify-center space-x-2">
+                  <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 bg-primary rounded-full animate-pulse delay-100"></div>
+                  <div className="w-2 h-2 bg-primary rounded-full animate-pulse delay-200"></div>
+                </div>
               </CardContent>
             </Card>
 
-            <Card className="text-center hover:shadow-lg transition-all duration-300">
+            <Card
+              className="text-center hover:shadow-lg hover:scale-105 transition-all duration-500 group border-2 hover:border-accent/50"
+              style={{
+                transform: `translateY(${Math.sin(scrollY * 0.01 + 1) * 5}px)`,
+                transition: "transform 0.1s ease-out",
+              }}
+            >
               <CardHeader>
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
                   <Users className="w-8 h-8 text-accent" />
                 </div>
                 <CardTitle className="text-xl">Product Management</CardTitle>
+                <Badge variant="outline" className="text-xs">
+                  Data-Driven
+                </Badge>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
                   Strategic product vision and roadmap development for
                   healthcare innovation.
                 </p>
+                <div className="mt-4 flex justify-center space-x-2">
+                  <div className="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 bg-accent rounded-full animate-pulse delay-100"></div>
+                  <div className="w-2 h-2 bg-accent rounded-full animate-pulse delay-200"></div>
+                </div>
               </CardContent>
             </Card>
 
-            <Card className="text-center hover:shadow-lg transition-all duration-300">
+            <Card
+              className="text-center hover:shadow-lg hover:scale-105 transition-all duration-500 group border-2 hover:border-atflow-teal/50"
+              style={{
+                transform: `translateY(${Math.sin(scrollY * 0.01 + 2) * 5}px)`,
+                transition: "transform 0.1s ease-out",
+              }}
+            >
               <CardHeader>
-                <div className="w-16 h-16 bg-atflow-teal/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Zap className="w-8 h-8 text-atflow-teal" />
+                <div className="w-16 h-16 bg-atflow-teal/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
+                  <Code className="w-8 h-8 text-atflow-teal" />
                 </div>
-                <CardTitle className="text-xl">Development</CardTitle>
+                <CardTitle className="text-xl">AI Development</CardTitle>
+                <Badge variant="outline" className="text-xs">
+                  ML/DL Expert
+                </Badge>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Full-stack development with expertise in secure, scalable
-                  healthcare applications.
+                  Full-stack development with expertise in AI/ML, secure,
+                  scalable healthcare applications.
                 </p>
+                <div className="mt-4 flex justify-center space-x-2">
+                  <div className="w-2 h-2 bg-atflow-teal rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 bg-atflow-teal rounded-full animate-pulse delay-100"></div>
+                  <div className="w-2 h-2 bg-atflow-teal rounded-full animate-pulse delay-200"></div>
+                </div>
               </CardContent>
             </Card>
 
-            <Card className="text-center hover:shadow-lg transition-all duration-300">
+            <Card
+              className="text-center hover:shadow-lg hover:scale-105 transition-all duration-500 group border-2 hover:border-atflow-mint/50"
+              style={{
+                transform: `translateY(${Math.sin(scrollY * 0.01 + 3) * 5}px)`,
+                transition: "transform 0.1s ease-out",
+              }}
+            >
               <CardHeader>
-                <div className="w-16 h-16 bg-atflow-mint/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-atflow-mint/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-300">
                   <Stethoscope className="w-8 h-8 text-atflow-mint" />
                 </div>
-                <CardTitle className="text-xl">Medical</CardTitle>
+                <CardTitle className="text-xl">Medical AI</CardTitle>
+                <Badge variant="outline" className="text-xs">
+                  Clinical Expert
+                </Badge>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
                   Clinical expertise ensuring medical accuracy and
-                  evidence-based approaches.
+                  evidence-based AI approaches.
                 </p>
+                <div className="mt-4 flex justify-center space-x-2">
+                  <div className="w-2 h-2 bg-atflow-mint rounded-full animate-pulse"></div>
+                  <div className="w-2 h-2 bg-atflow-mint rounded-full animate-pulse delay-100"></div>
+                  <div className="w-2 h-2 bg-atflow-mint rounded-full animate-pulse delay-200"></div>
+                </div>
               </CardContent>
             </Card>
           </div>

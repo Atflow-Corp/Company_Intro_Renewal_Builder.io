@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
 import {
   Heart,
   Brain,
@@ -25,6 +26,14 @@ import {
   Sparkles,
   Shield,
   Zap,
+  Bot,
+  MessageCircle,
+  Cpu,
+  Search,
+  Smile,
+  TrendingUp,
+  Code,
+  Database,
 } from "lucide-react";
 
 const Index = () => {
